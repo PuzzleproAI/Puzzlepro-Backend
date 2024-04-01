@@ -10,6 +10,8 @@ import numpy as np
 from pydantic import BaseModel
 from recogniser import recognise_sudoku, recognise_mixed_sudoku
 
+import utils.transport
+import utils.session
 app = FastAPI()
 security = HTTPBasic()
 
